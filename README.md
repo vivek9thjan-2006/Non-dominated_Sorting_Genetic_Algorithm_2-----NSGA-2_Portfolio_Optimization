@@ -1,0 +1,1 @@
+# Non-dominated_Sorting_Genetic_Algorithm_2-----NSGA-2_Portfolio_Optimization
