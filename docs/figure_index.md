@@ -1,0 +1,1 @@
+# Figures extracted from the supplied notebook\n\nThe PNG files in `figures/` are saved visual outputs embedded in the notebook. The notebook remains the canonical source for regenerating plots. Files are named by notebook cell and output index.\n

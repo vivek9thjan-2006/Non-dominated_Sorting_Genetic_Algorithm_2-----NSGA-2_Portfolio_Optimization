@@ -1,0 +1,1 @@
+# Figures\n\nThis folder contains PNG graph outputs extracted from the uploaded notebook so they can be viewed without running it. Run the notebook to regenerate/update figures.\n

@@ -1,0 +1,1 @@
+# Data\n\nBundled price and metadata files are synthetic sample data for demonstration and testing only.\n

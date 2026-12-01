@@ -1,0 +1,1 @@
+# Results\n\nNotebook-generated CSV exports and new plots can be saved here. Generated outputs are excluded from version control by default.\n
